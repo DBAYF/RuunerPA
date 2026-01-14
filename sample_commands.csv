@@ -1,0 +1,14 @@
+Commands
+show version
+show interfaces status
+show ip route
+show running-config brief
+configure terminal
+hostname DemoRouter
+interface ethernet 0/1
+description Test Interface
+ip address 10.0.0.1 255.255.255.0
+no shutdown
+exit
+end
+write memory
